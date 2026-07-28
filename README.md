@@ -1,6 +1,6 @@
 # Stacklight Feedback
 
-Public issue tracker for **[Stacklight](https://stacklightapp.com)** — the native iOS and Apple Watch dashboard for your homelab.
+Public issue tracker for **[Stacklight](https://stacklightapp.com)** ([App Store](https://apps.apple.com/app/stacklight-homelab-monitor/id6772347262)) — the native iOS and Apple Watch dashboard for your homelab.
 
 [![App](https://img.shields.io/badge/app-stacklightapp.com-0a84ff?style=flat-square)](https://stacklightapp.com)
 [![Bugs](https://img.shields.io/github/issues/stacklightapp/feedback/bug?style=flat-square&label=bugs&color=ef4444)](https://github.com/stacklightapp/feedback/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
